@@ -104,29 +104,6 @@ a:hover { color: var(--rose); }
 }
 .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--text); }
 
-/* ---- projects dashboard: persistent tab bar over an embedded app ---- */
-.dash-bar { border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
-.dash-bar-inner {
-  display: flex; justify-content: space-between; align-items: center;
-  gap: 16px; padding-top: 0; padding-bottom: 0;
-}
-.dash-tabs { display: flex; gap: clamp(18px, 3vw, 32px); overflow-x: auto; }
-.dash-tab {
-  padding: 14px 0 12px; font-size: 14px; color: var(--muted);
-  border-bottom: 2px solid transparent; white-space: nowrap;
-}
-.dash-tab:hover { color: var(--text); }
-.dash-tab[aria-selected="true"] { color: var(--text); border-bottom-color: var(--rose); }
-.dash-open { white-space: nowrap; }
-.dash-open:hover { color: var(--rose); }
-.dash-stage { height: calc(100dvh - 160px); min-height: 480px; background: var(--black); }
-.dash-frame { display: block; width: 100%; height: 100%; border: 0; }
-.dash-frame[hidden] { display: none; }
-/* Spread Anomaly's own nav (42px + 2*clamp padding + 1px border) until it ships embedded mode. */
-.dash-stage { --legacy-nav: calc(43px + 2 * clamp(24px, 3.2vw, 34px)); overflow: hidden; }
-.dash-frame[data-crop] { margin-top: calc(-1 * var(--legacy-nav)); height: calc(100% + var(--legacy-nav)); }
-@media (max-width: 760px) { .dash-open { display: none; } }
-
 /* ---- section pattern: a label, a list, air ---- */
 section { padding: clamp(70px, 12vh, 130px) 0 0; scroll-margin-top: 40px; }
 .label { margin: 0 0 34px; font-size: 13px; color: var(--muted); font-weight: 400; }

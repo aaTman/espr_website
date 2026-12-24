@@ -1,7 +1,7 @@
 ---
 interface Props {
   overlay?: boolean;      // true on the landing page (nav floats over the hero)
-  current?: string;       // 'projects' | 'writing' | 'about'
+  current?: string;       // 'writing' | 'about' | 'resume'
 }
 const { overlay = false, current } = Astro.props;
 ---
@@ -20,7 +20,7 @@ const { overlay = false, current } = Astro.props;
       <span></span>
     </button>
     <div class="nav-links" id="site-nav-menu">
-      <a href="/projects/" aria-current={current === 'projects' ? 'page' : undefined}>Projects</a>
+      <a href="https://weather.espr.ai">Project Dashboard</a>
       <a href="/about/" aria-current={current === 'about' ? 'page' : undefined}>About</a>
       <a href="/blog/" aria-current={current === 'writing' ? 'page' : undefined}>Writing</a>
       <a href="/resume/" aria-current={current === 'resume' ? 'page' : undefined}>Resume/CV</a>
